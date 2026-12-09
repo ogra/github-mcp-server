@@ -1,3 +1,5 @@
+//go:debug x509usefallbackroots=1
+
 package main
 
 import (
@@ -20,6 +22,7 @@ import (
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
 	"github.com/spf13/viper"
+	_ "golang.org/x/crypto/x509roots/fallback"
 )
 
 // These variables are set by the build process using ldflags.
